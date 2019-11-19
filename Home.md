@@ -1,1 +1,1 @@
-Welcome to the PasswordsPleasev2 wiki!
+"Passwords, Please" is a 3D browser-based puzzle game created for the IT Training department at Indiana University. The purpose of this game is to provide a short, educational experience focused on identifying problematic cyber-security practices commonly found among online users and how we can better address poor security habits.
