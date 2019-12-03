@@ -28,6 +28,15 @@ List of Decoys:
 * dragon
 * monkey
 
+# Required Functionality
+* Camera movement to focus on particular sections (click to move)
+* Select and interact with objects (selecting the computer to type and selecting the paper notes)
+* Listen to keyboard input when selecting computer
+* Display and refresh computer screen when input received
+* Change Computer Screen UI on certain conditions
+* Determine Password Validity
+* Exit Interactions (stop typing in computer to move somewhere)
+
 # Art Assets
 * Desk
 * Chair
