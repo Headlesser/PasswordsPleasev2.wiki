@@ -1,1 +1,23 @@
+# Summary
 "Passwords, Please" is a 3D browser-based puzzle game created for the IT Training department at Indiana University. The purpose of this game is to provide a short, educational experience focused on identifying problematic cyber-security practices commonly found among users, and show players where they are lacking when it comes to utilizing safe security habits.
+
+# Development Structure
+Developing it much in the same sense as building a sandwich. 
+* Player starts and has first interaction : bottom bun
+* Player acquires safe pass-code from previous interaction and accesses safe : top bun
+* All interactions that lead to the top bun act as the meat and condiments that slowly make the entire experience more varied and interesting.
+
+# Lessons from Interactions
+##  Basic Password Complexity
+* Take away should be: Short passwords can be easier to guess and using easily accessible personal information as basis for a password allows for easy breaches of security.
+* Achieved by: Having the password simple and located nearby on an open source. Enforced by a inner monologue that indicates leaving information out in the open made things a lot easier than it should have been.
+## Two Factor Authentication
+* Take away should be: The way this form of security works well if other forms of security are strong as well. 
+* Achieved by: (To be determined)
+## Security Questions
+* Take away should be: These work well when strong questions are picked. If questions use easily accessible public information as answers, they can be breached with just the right amount of poking around. 
+* Achieved by: (To be determined)
+
+#Puzzles
+* [Logging into the computer](https://github.com/Headlesser/PasswordsPleasev2/wiki/Puzzle-1---Computer-Login-Password)
+* [Getting Into the Safe](https://github.com/Headlesser/PasswordsPleasev2/wiki/End---Getting-Into-the-Safe)
