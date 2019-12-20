@@ -18,6 +18,6 @@ Developing it much in the same sense as building a sandwich.
 * Take away should be: These work well when strong questions are picked. If questions use easily accessible public information as answers, they can be breached with just the right amount of poking around. 
 * Achieved by: (To be determined)
 
-#Puzzles
-* [Logging into the computer](https://github.com/Headlesser/PasswordsPleasev2/wiki/Puzzle-1---Computer-Login-Password)
-* [Getting Into the Safe](https://github.com/Headlesser/PasswordsPleasev2/wiki/End---Getting-Into-the-Safe)
+# Puzzles
+* [Logging Into the Computer](https://github.com/Headlesser/PasswordsPleasev2/wiki/Puzzle-1---Computer-Login-Password)
+* [The Final Breach](https://github.com/Headlesser/PasswordsPleasev2/wiki/End---Getting-Into-the-Safe)
