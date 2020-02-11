@@ -13,10 +13,10 @@ Developing it much in the same sense as building a sandwich.
 * Achieved by: Having the password simple and located nearby on an open source. Enforced by a inner monologue that indicates leaving information out in the open made things a lot easier than it should have been.
 ## Two Factor Authentication
 * Take away should be: The way this form of security works well if other forms of security are strong as well. 
-* Achieved by: (To be determined)
+* Achieved by: Showing the structure of 2FA in a non-traditional way. 2FA is essentially a box with valuables inside a locked box and the key can potentially be inside another locked, but separate box. Using dialogue from the player character, it will be reinforced that the "keys" for these locks should be well guarded or else the function of the locks is seemingly redundant.
 ## Security Questions
 * Take away should be: These work well when strong questions are picked. If questions use easily accessible public information as answers, they can be breached with just the right amount of poking around. 
-* Achieved by: (To be determined)
+* Achieved by: Players will have to deal with answering generic security questions to bypass a lock
 
 # Puzzles
 * [Logging Into the Computer](https://github.com/Headlesser/PasswordsPleasev2/wiki/Puzzle-1---Computer-Login-Password)
