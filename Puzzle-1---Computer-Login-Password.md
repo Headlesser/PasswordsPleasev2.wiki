@@ -10,23 +10,19 @@
 
 # Possible Issues
 * Players not being able to figure out the password or get bored trying to find the correct one
+* Players finding the password too easily
 * Players not realizing they need to access the computer at the beginning
 * Players not understanding what they are trying to do overall (without having a giant wall of text that holds their hand from the beginning)
 
-# Correct Password & Decoy Passwords
+# Correct Password & Hints
 Correct: 
-* newpassword
+* Karen
 
-List of Decoys: 
-* 123456
-* password
-* passw0rd
-* lifehack
-* abc123
-* qwerty
-* letmein
-* dragon
-* monkey
+List of Hints: 
+* I should remember to get a present for **mom** this week.
+* I really need to update my password with something I'll remember. Maybe I can ask **my relatives** for ideas?
+* I can't wait for lunch time, **Karen** packed me some of her home-cooked casserole.
+
 
 # Required Functionality
 * Camera movement to focus on particular sections (click to move)
