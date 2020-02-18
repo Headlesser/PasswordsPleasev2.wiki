@@ -16,12 +16,13 @@
 
 # Correct Password & Hints
 Correct: 
-* Karen
+* Rose
 
 List of Hints: 
-* I should remember to get a present for **mom** this week.
-* I really need to update my password with something I'll remember. Maybe I can ask **my relatives** for ideas?
-* I can't wait for lunch time, **Karen** packed me some of her home-cooked casserole.
+* Wow! I can't believe **Karen and mom** have the same middle name! I guess they both DO look like **Roses**.
+* I really need to get a notebook to write all my passwords in instead of **these random pieces of paper**...
+* Password Hint: **Relative Plant**
+	- The password is the victim's mother's middle name.
 
 
 # Required Functionality
