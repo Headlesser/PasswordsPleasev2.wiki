@@ -24,6 +24,12 @@ List of Hints:
 * Password Hint: **Relative Plant**
 	- The password is the victim's mother's middle name.
 
+## Text Monologues
+
+* Reach the PC, monologue to self ("Hm. Their computer has a password to it. It would be hard to guess without some sort of clue. Unfortunate for this poor sap they wrote it down and stuck it right on their monitor...")
+* Upon entering 'Rose' into the PC, monologue to self ("That was too easy! While the clue was reasonable, it's never a good idea to write your password down, especially in a place that's right out in the open. Writing it down on paper defeats the entire purpose of having a clue anyway.")
+* Upon the security question screen appearing, aka the same trigger as above ("The second screen has turned on and there's... three security questions?! That's three times the work I have to do! Well, considering this person's habits, maybe they left some more clues to the answers laying about their office...")
+
 
 # Required Functionality
 * Camera movement to focus on particular sections (click to move)
