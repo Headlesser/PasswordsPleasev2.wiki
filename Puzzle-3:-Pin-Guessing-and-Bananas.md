@@ -1,5 +1,3 @@
-# Question 1
-
 # Question 2 **What was the name of your favorite childhood stuffed toy**
 ## Answer: Banana
 ### Progression
@@ -17,4 +15,7 @@
 * Banana model (split into 3 pieces)
 * Box model that can be opened after unlocked
 * Lock (either part of the box or something else) that has 4 buttons for pressing
-# Question 3
+
+
+### Ideas
+3 banana pieces can be picked up, they all combine together once the third piece is picked up (turn into 1 item in the inventory). Put banana into banana shrine, reveals the banana name plate.
