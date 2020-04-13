@@ -17,6 +17,7 @@
 6. The player picks up the third piece of the toy and all three combine together automatically, forming the shape of a banana. 'Banana' is not the password, however. The player must place the toy on the altar to reveal the name.
 	- After placing the banana, the nameplate lights up and reveals the toy's name.
 	- The answer to question 2 is 'Banamaba'.
+9. Player enters the phrase **Banamaba** into the computer, security question 2 is completed.
 
 
 
