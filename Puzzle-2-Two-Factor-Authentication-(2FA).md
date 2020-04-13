@@ -5,7 +5,7 @@ This puzzle is applicably split up into three sub-sections in the form of three 
 	- Next goal is immediately presented. Each security question has a text field that must be manually typed in with the correct answer.
 	- Player may choose which question to work on at any given time, allowing for them to try solving another puzzle should they get stuck.
 	- There is no penalty for guessing incorrectly. But there will be dialogue to stop the player and explain the **brute force** method, which will prompt them to look for more clues.
-### Puzzle 2.1
+### Puzzle 2
 2. Question 1: **What is your favorite kind of flower?**
 3. Player explores the room. There is a label on the filing cabinet containing the answer with the text "pressed flower collection".
 	- Player assumes their victim's favorite flower is kept inside the cabinet.
