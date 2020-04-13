@@ -1,3 +1,5 @@
+This is the second security question puzzle.
+
 # Planned Progression
 1. Player will find 2 pieces of banana that can be clicked on and added to the inventory. These pieces are located throughout the room.
 	- One piece of banana will be locked in a box that uses a button-pressing combo lock. There will be only 4 buttons and the password will be something simple like 1111 or 1234. The hint provided to the player will be given by inner dialogue stating that despite having no hints about the password, guessing by mashing buttons might work.
