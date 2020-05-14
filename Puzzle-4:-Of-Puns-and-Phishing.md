@@ -19,12 +19,9 @@ This is the third security question puzzle.
 	- The answer to question 3 is **'Goby Mick'**.
 6. Player enters the phrase **Goby Mick** into the computer, security question 3 is completed.
 
-# Possible Issues
-# Required Functionality
 # Required Art Assets
 * Whale Poster
 * Spearfishing Poster
 * Email Poster
 * Vishing Poster
 * Smishing Poster
-# Required Sound Assets
