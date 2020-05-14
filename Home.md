@@ -20,4 +20,3 @@ Developing it much in the same sense as building a sandwich.
 
 # Puzzles
 * [Logging Into the Computer](https://github.com/Headlesser/PasswordsPleasev2/wiki/Puzzle-1---Computer-Login-Password)
-* [The Final Breach](https://github.com/Headlesser/PasswordsPleasev2/wiki/End---Getting-Into-the-Safe)
