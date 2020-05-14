@@ -26,7 +26,3 @@ This puzzle is applicably split up into three sub-sections in the form of three 
 	- **Marigold** is the answer to question 1.
 9. Player enters the phrase **Marigold** into the computer, security question 1 is completed.
 
-# Possible Issues
-# Required Functionality
-# Required Art Assets
-# Required Sound Assets
