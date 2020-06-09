@@ -15,7 +15,7 @@
 * Players not understanding what they are trying to do overall (without having a giant wall of text that holds their hand from the beginning)
 
 # Correct Password & Hints
-Correct: 
+Correct answer: 
 * Rose
 
 List of Hints: 
