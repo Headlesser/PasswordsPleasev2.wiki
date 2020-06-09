@@ -18,5 +18,3 @@ Developing it much in the same sense as building a sandwich.
 * Take away should be: These work well when strong questions are picked. If questions use easily accessible public information as answers, they can be breached with just the right amount of poking around. 
 * Achieved by: Players will have to deal with answering generic security questions to bypass a lock by answering questions with specific passwords that only the creator should know. However the questions will be rather generic and show why choosing questions where the answers can be easily discovered in public settings (like the internet or at home) and makes it easier for this form of security to fail.
 
-# Puzzles
-* [Logging Into the Computer](https://github.com/Headlesser/PasswordsPleasev2/wiki/Puzzle-1---Computer-Login-Password)
