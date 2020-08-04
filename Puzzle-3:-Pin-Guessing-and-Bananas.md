@@ -8,15 +8,12 @@ This is the second security question puzzle.
 ### Puzzle 3
 2. Question 2: **What was the name of your favorite childhood stuffed toy?**
 3. The player explores the room. They are able to find one third of the stuffed toy out in the open, easily accessible by clicking on it.
-	- The piece of the toy is found on one of the red chairs in the room.
+	- The piece of the toy is found on a shelf of office supplies.
 	- The player knows this is part of the toy, Wolfrid hints to them that the toy is broken and must be repaired to figure out what it is.
 	- There is a strange 'altar' in the room with a blocked name plate that says 'my favorite toy'. The toy must be placed here, completely repaired, to reveal the name.
-4. The player finds the second piece of the toy .... in some circumstances (TBE)
-5. The player finds the third piece of the toy locked inside of a box with a 3 digit combination lock.
-	- The lock has the 'default' pin as the answer (ex. 000, 111). Wolfrid will comment that, considering this person's habits, perhaps they did not bother to change the pin from the default.
-	- There is a piece of paper by the box with the instruction manual/packaging for the lock, it has the default pin printed on it.
-	- The player is easily able to use the default pin to open the box. The lesson is that you should never use the default password you are given. (000, 'admin' for administrative accounts, etc).
-6. The player picks up the third piece of the toy and all three combine together automatically, forming the shape of a banana. 'Banana' is not the password, however. The player must place the toy on the altar to reveal the name.
+4. The player finds the second piece of the toy in the garbage can near the desk.
+5. The player finds the third piece of the toy sitting near the altar, insinuating that the toy must be placed there once repaired.
+6. The player picks up the third piece of the toy (in no defined order) and all three combine together automatically, forming the shape of a banana. 'Banana' is not the password, however. The player must place the toy on the altar to reveal the name.
 	- After placing the banana, the nameplate lights up and reveals the toy's name.
 	- The answer to question 2 is 'Banamaba'.
 9. Player enters the phrase **Banamaba** into the computer, security question 2 is completed.
