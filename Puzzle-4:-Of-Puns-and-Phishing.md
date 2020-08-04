@@ -1,9 +1,7 @@
 This is the third security question puzzle.
 # Planned Progression
 1. Player has logged into the computer and finds themselves faced with a password storage account that is locked behind three security questions.
-	- Next goal is immediately presented. Each security question has a text field that must be manually typed in with the correct answer.
-	- Player may choose which question to work on at any given time, allowing for them to try solving another puzzle should they get stuck.
-	- There is no penalty for guessing incorrectly. But there will be dialogue to stop the player and explain the **brute force** method, which will prompt them to look for more clues.
+	- This puzzle is focused mainly on providing players with some definitions and topics to think about, presented in a comedic way. Various aspects of phishing and common techniques used by phishers are explored here and identified to the player.
 ### Puzzle 4
 2. Question 3: **What is your favorite novel?**
 3. Player explores the room. There are a multitude of posters, brochures, and other images showing different kinds of activities around the office.
