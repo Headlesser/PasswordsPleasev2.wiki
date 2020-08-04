@@ -1,8 +1,8 @@
 This is the second security question puzzle.
 
 # Planned Progression
-1. Player will find 2 pieces of banana that can be clicked on and added to the inventory. These pieces are located throughout the room.
-	- One piece of banana will be locked in a box that uses a button-pressing combo lock. There will be only 4 buttons and the password will be something simple like 1111 or 1234. The hint provided to the player will be given by inner dialogue stating that despite having no hints about the password, guessing by mashing buttons might work.
+1. Player will find 3 pieces of a banana that can be clicked on and added to the inventory. These pieces are located throughout the room.
+	- While this puzzle does not explicitly utilize any technological means of inputting a password or pin key, the intention is to attempt to draw the player's mind towards the idea of what sorts of words or phrases they might use as a password. Using something meaningful to you that other people might very easily know or figure out is not a secure option. This differs from puzzle 2 in that that puzzle was more focused on the idea of physically locking away your passwords into some sort of container or box. 
 	- When the player gets the last piece, the entire banana is put together and is reflected in the inventory bar. Wolfrid can then place the banana figure on an altar which reveals the 'name' of the stuffed toy.
 
 ### Puzzle 3
