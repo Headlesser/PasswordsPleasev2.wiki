@@ -2,7 +2,7 @@
 1. Player receives the pass-code after successfully entering the correct answer to all 3 security questions.
 2. Player enters the pass-code into the safe.
 * This will be handled by a 9-digit keypad with a 4-digit pass-code.
-4. When confirmed that pass-code is correct, trigger end game content.
+3. When confirmed that pass-code is correct, trigger end game content.
 
 # Possible Issues
 * If we continue with original plan of using a hidden safe, players could end up never finding it or the hints leading up to it.
