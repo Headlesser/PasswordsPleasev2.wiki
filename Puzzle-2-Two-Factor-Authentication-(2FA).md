@@ -4,7 +4,7 @@ This puzzle is applicably split up into three sub-sections in the form of three 
 1. Player has logged into the computer and finds themselves faced with a password storage account that is locked behind three security questions.
 	- Next goal is immediately presented. Each security question has a text field that must be manually typed in with the correct answer.
 	- Player may choose which question to work on at any given time, allowing for them to try solving another puzzle should they get stuck.
-	- There is no penalty for guessing incorrectly. But there will be dialogue to stop the player and explain the **brute force** method, which will prompt them to look for more clues.
+	- This puzzle is intended to have the player think about the idea of keeping your passwords stored away in some kind of physical place (in this case, a locked cabinet). It is secure, to an extent, but still has its own problems such as losing the key to whatever container you are storing things in, etc.
 ### Puzzle 2
 2. Question 1: **What is your favorite kind of flower?**
 3. Player explores the room. There is a label on the filing cabinet containing the answer with the text "pressed flower collection".
